@@ -35,7 +35,7 @@ public class MarbleEscape extends JPanel implements ActionListener, KeyListener 
         walls.clear();
         coins.clear();
         traps.clear();
-
+//h
         x = 60;
         y = 60;
         vx = 0;
